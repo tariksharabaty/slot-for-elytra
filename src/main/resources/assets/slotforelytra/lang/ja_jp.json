@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "一般設定",
+  "slotforelytra.config.features": "機能",
+  "slotforelytra.config.show_panel": "インベントリにエリトラスロットを表示",
+  "slotforelytra.config.show_panel.desc": "プレイヤーインベントリのサイドパネルに専用のエリトラスロットを表示します。",
+  "slotforelytra.config.hide_cape": "翼の下のマントを非表示",
+  "slotforelytra.config.hide_cape.desc": "エリトラスロットにエリトラが装備されている時、プレイヤーのマントを非表示にします。",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "チェストプレートを装備しながら同時に大空を滑空しよう！",
+  "modmenu.summaryTranslation.slotforelytra": "チェストプレートを装備しながら同時に大空を滑空しよう！"
+}

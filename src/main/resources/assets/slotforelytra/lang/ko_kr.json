@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "일반 설정",
+  "slotforelytra.config.features": "기능",
+  "slotforelytra.config.show_panel": "인벤토리에 겉날개 슬롯 표시",
+  "slotforelytra.config.show_panel.desc": "플레이어 인벤토리 측면 패널에 전용 겉날개 슬롯을 표시합니다.",
+  "slotforelytra.config.hide_cape": "날개 아래 망토 숨기기",
+  "slotforelytra.config.hide_cape.desc": "겉날개 슬롯에 겉날개를 장착했을 때 플레이어의 망토를 숨깁니다.",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "흉갑을 착용한 채로 하늘을 날아오르세요!",
+  "modmenu.summaryTranslation.slotforelytra": "흉갑을 착용한 채로 하늘을 날아오르세요!"
+}

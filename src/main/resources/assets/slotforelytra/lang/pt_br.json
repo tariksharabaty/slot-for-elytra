@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "Configurações Gerais",
+  "slotforelytra.config.features": "Recursos",
+  "slotforelytra.config.show_panel": "Mostrar compartimento de élitros no inventário",
+  "slotforelytra.config.show_panel.desc": "Exibe o compartimento dedicado de élitros no painel lateral do inventário do jogador.",
+  "slotforelytra.config.hide_cape": "Ocultar capa sob as asas",
+  "slotforelytra.config.hide_cape.desc": "Oculta a capa do jogador quando os élitros estão equipados no compartimento dedicado.",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "Vista seu peitoral e voe pelos céus ao mesmo tempo!",
+  "modmenu.summaryTranslation.slotforelytra": "Vista seu peitoral e voe pelos céus ao mesmo tempo!"
+}

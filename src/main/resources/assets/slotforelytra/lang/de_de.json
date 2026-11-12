@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "Allgemeine Einstellungen",
+  "slotforelytra.config.features": "Funktionen",
+  "slotforelytra.config.show_panel": "Elytren-Platz im Inventar anzeigen",
+  "slotforelytra.config.show_panel.desc": "Zeigt den dedizierten Elytren-Platz in der Seitenleiste des Spieler-Inventars an.",
+  "slotforelytra.config.hide_cape": "Umhang unter Flügeln verbergen",
+  "slotforelytra.config.hide_cape.desc": "Blendet den Spieler-Umhang aus, wenn Elytren im Elytren-Platz ausgerüstet sind.",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "Trage deinen Brustpanzer und gleite gleichzeitig durch die Lüfte!",
+  "modmenu.summaryTranslation.slotforelytra": "Trage deinen Brustpanzer und gleite gleichzeitig durch die Lüfte!"
+}

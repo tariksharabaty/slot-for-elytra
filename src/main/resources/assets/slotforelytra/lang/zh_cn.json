@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "常规设置",
+  "slotforelytra.config.features": "特性",
+  "slotforelytra.config.show_panel": "在物品栏中显示鞘翅槽位",
+  "slotforelytra.config.show_panel.desc": "在玩家物品栏侧边栏中显示专用的鞘翅槽位。",
+  "slotforelytra.config.hide_cape": "隐藏翅膀下的披风",
+  "slotforelytra.config.hide_cape.desc": "在鞘翅槽位装备鞘翅时隐藏玩家披风。",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "穿上胸甲的同时尽情在天空中翱翔！",
+  "modmenu.summaryTranslation.slotforelytra": "穿上胸甲的同时尽情在天空中翱翔！"
+}

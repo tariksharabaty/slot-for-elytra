@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "Configuración general",
+  "slotforelytra.config.features": "Funciones",
+  "slotforelytra.config.show_panel": "Mostrar ranura de élitros en el inventario",
+  "slotforelytra.config.show_panel.desc": "Muestra la ranura dedicada de élitros en el panel lateral del inventario del jugador.",
+  "slotforelytra.config.hide_cape": "Ocultar capa bajo las alas",
+  "slotforelytra.config.hide_cape.desc": "Oculta la capa del jugador cuando los élitros están equipados en la ranura de élitros.",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "¡Ponte tu pechera y surca los cielos al mismo tiempo!",
+  "modmenu.summaryTranslation.slotforelytra": "¡Ponte tu pechera y surca los cielos al mismo tiempo!"
+}

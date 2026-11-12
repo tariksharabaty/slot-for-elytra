@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "Paramètres généraux",
+  "slotforelytra.config.features": "Fonctionnalités",
+  "slotforelytra.config.show_panel": "Afficher l'emplacement d'élytres dans l'inventaire",
+  "slotforelytra.config.show_panel.desc": "Affiche l'emplacement dédié aux élytres sur le panneau latéral de l'inventaire du joueur.",
+  "slotforelytra.config.hide_cape": "Masquer la cape sous les ailes",
+  "slotforelytra.config.hide_cape.desc": "Masque la cape du joueur lorsque des élytres sont équipés dans l'emplacement dédié.",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "Enfilez votre plastron et envolez-vous dans les cieux en même temps !",
+  "modmenu.summaryTranslation.slotforelytra": "Enfilez votre plastron et envolez-vous dans les cieux en même temps !"
+}

@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "Общие настройки",
+  "slotforelytra.config.features": "Функции",
+  "slotforelytra.config.show_panel": "Показывать слот для элитр в инвентаре",
+  "slotforelytra.config.show_panel.desc": "Отображает специальный слот для элитр на боковой панели инвентаря игрока.",
+  "slotforelytra.config.hide_cape": "Скрывать плащ под крыльями",
+  "slotforelytra.config.hide_cape.desc": "Скрывает плащ игрока, когда элитры надеты в слот для элитр.",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "Наденьте нагрудник и парите в небесах одновременно!",
+  "modmenu.summaryTranslation.slotforelytra": "Наденьте нагрудник и парите в небесах одновременно!"
+}

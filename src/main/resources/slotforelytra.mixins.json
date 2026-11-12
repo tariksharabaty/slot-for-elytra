@@ -1,0 +1,30 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.oidioomstudio.slotforelytra.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "injectors": {
+    "defaultRequire": 1
+  },
+  "mixins": [
+    "ArmorSlotMixin",
+    "CreativeSlotPacketMixin",
+    "EntityAccessor",
+    "EquippableSwapMixin",
+    "InventoryMenuQuickMoveMixin",
+    "InventoryMenuSlotMixin",
+    "ItemStackModifierMixin",
+    "LivingEntityEquipMixin",
+    "LivingEntityGlideMixin"
+  ],
+  "client": [
+    "client.AvatarRendererMixin",
+    "client.CapeLayerMixin",
+    "client.CreativeInventoryScreenMixin",
+    "client.HumanoidMobRendererMixin",
+    "client.HumanoidRenderStateMixin",
+    "client.InventoryScreenMixin",
+    "client.RecipeBookScreenMixin",
+    "client.WingsLayerMixin"
+  ]
+}

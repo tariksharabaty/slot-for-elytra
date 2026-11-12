@@ -1,0 +1,13 @@
+{
+  "slotforelytra.config.title": "Slot for Elytra",
+  "slotforelytra.config.general": "General Settings",
+  "slotforelytra.config.features": "Features",
+  "slotforelytra.config.show_panel": "Show Elytra Slot in Inventory",
+  "slotforelytra.config.show_panel.desc": "Displays the dedicated Elytra Slot on the side panel of the player inventory.",
+  "slotforelytra.config.hide_cape": "Hide Cape Under Wings",
+  "slotforelytra.config.hide_cape.desc": "Hides the player cape when elytra wings are equipped in the elytra slot.",
+  "modmenu.instagram.lordotarik": "Tarek Sharabaty Instagram",
+  "modmenu.instagram.oidioom": "Oidioom İnstagram",
+  "modmenu.descriptionTranslation.slotforelytra": "Wear your chestplate and soar the skies at the same time!",
+  "modmenu.summaryTranslation.slotforelytra": "Wear your chestplate and soar the skies at the same time!"
+}

@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "id": "slotforelytra",
+  "version": "${version}",
+  "name": "Slot for Elytra",
+  "description": "Wear your chestplate and soar the skies at the same time!",
+  "authors": [
+    "Tarek Sharabaty",
+    "Oidioom"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.oidioomstudio.slotforelytra.SlotForElytraMod"
+    ],
+    "client": [
+      "com.oidioomstudio.slotforelytra.client.SlotForElytraClientMod"
+    ],
+    "modmenu": [
+      "com.oidioomstudio.slotforelytra.client.SlotForElytraModMenuIntegration"
+    ]
+  },
+  "mixins": [
+    "slotforelytra.mixins.json"
+  ],
+  "accessWidener": "slotforelytra.accesswidener",
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~26.3",
+    "fabric-api": "*",
+    "olib": ">=0.0.1"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.instagram.lordotarik": "https://www.instagram.com/tariksby",
+        "modmenu.instagram.oidioom": "https://www.instagram.com/oidioom"
+      }
+    }
+  }
+}
